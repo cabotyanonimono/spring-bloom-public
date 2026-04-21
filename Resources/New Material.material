@@ -1,0 +1,143 @@
+{
+    "value0": {
+        "polymorphic_id": 1073741824,
+        "ptr_wrapper": {
+            "id": 2147483649,
+            "data": {
+                "cereal_class_version": 1,
+                "value0": {
+                    "cereal_class_version": 1,
+                    "m_guid_": "8e322c91-7210-403a-b6e8-df50e5a67fab",
+                    "m_name_": "New Material.material"
+                },
+                "p_shared_shader": {
+                    "value0": {
+                        "cereal_class_version": 1,
+                        "m_guid_": "438d81d7-b61f-4703-a568-7fe8484e54a5",
+                        "m_type_": 2,
+                        "m_stored_reference_": {
+                            "polymorphic_id": 0
+                        }
+                    }
+                },
+                "p_shared_material_block": {
+                    "polymorphic_id": 1073741824,
+                    "ptr_wrapper": {
+                        "id": 2147483650,
+                        "data": {
+                            "cereal_class_version": 1,
+                            "value0": {
+                                "m_guid_": "84e05277-c31b-4983-a8b1-ebe9795cc36b",
+                                "m_name_": "Material Block of New Material.material"
+                            },
+                            "material_data": [
+                                {
+                                    "data": {
+                                        "polymorphic_id": 2147483649,
+                                        "polymorphic_name": "engine::MaterialData<Vector3>",
+                                        "ptr_wrapper": {
+                                            "id": 2147483651,
+                                            "data": {
+                                                "cereal_class_version": 1,
+                                                "value0": {
+                                                    "cereal_class_version": 1,
+                                                    "value0": {
+                                                        "m_guid_": "00000000-0000-0000-0000-000000000000",
+                                                        "m_name_": "Unknown Object"
+                                                    },
+                                                    "parameter": {
+                                                        "cereal_class_version": 1,
+                                                        "index": 0,
+                                                        "shader_type": 1,
+                                                        "name": "Player Position",
+                                                        "display_name": "",
+                                                        "type_hint": "float3"
+                                                    }
+                                                },
+                                                "value": {
+                                                    "v.x": 0.0,
+                                                    "v.y": 0.0,
+                                                    "v.z": 0.0
+                                                }
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "data": {
+                                        "polymorphic_id": 2147483650,
+                                        "polymorphic_name": "engine::MaterialData<float>",
+                                        "ptr_wrapper": {
+                                            "id": 2147483652,
+                                            "data": {
+                                                "cereal_class_version": 1,
+                                                "value0": {
+                                                    "value0": {
+                                                        "m_guid_": "00000000-0000-0000-0000-000000000000",
+                                                        "m_name_": "Unknown Object"
+                                                    },
+                                                    "parameter": {
+                                                        "index": 0,
+                                                        "shader_type": 1,
+                                                        "name": "Show Distance",
+                                                        "display_name": "",
+                                                        "type_hint": "float"
+                                                    }
+                                                },
+                                                "value": 10.0
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "data": {
+                                        "polymorphic_id": 2147483651,
+                                        "polymorphic_name": "engine::MaterialData<engine::AssetPtr<Texture2D>>",
+                                        "ptr_wrapper": {
+                                            "id": 2147483653,
+                                            "data": {
+                                                "cereal_class_version": 1,
+                                                "value0": {
+                                                    "value0": {
+                                                        "m_guid_": "00000000-0000-0000-0000-000000000000",
+                                                        "m_name_": "Unknown Object"
+                                                    },
+                                                    "parameter": {
+                                                        "index": 0,
+                                                        "shader_type": 1,
+                                                        "name": "Albedo",
+                                                        "display_name": "",
+                                                        "type_hint": "Texture2D"
+                                                    }
+                                                },
+                                                "value": {
+                                                    "value0": {
+                                                        "m_guid_": "fc449094-4b97-4358-9c72-992b2bbf8f7a",
+                                                        "m_type_": 2,
+                                                        "m_stored_reference_": {
+                                                            "polymorphic_id": 0
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            ],
+                            "pixel_shader_index": {
+                                "cbv_length": 2,
+                                "srv_length": 1,
+                                "uav_length": 0
+                            },
+                            "vertex_shader_index": {
+                                "cbv_length": 0,
+                                "srv_length": 0,
+                                "uav_length": 0
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

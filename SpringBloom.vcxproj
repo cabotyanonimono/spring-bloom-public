@@ -1,0 +1,933 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Components\animator.cpp" />
+    <ClCompile Include="Components\audio_event.cpp" />
+    <ClCompile Include="Components\audio_manager.cpp" />
+    <ClCompile Include="Components\barrier_target_provider.cpp" />
+    <ClCompile Include="Components\base_audio_event.cpp" />
+    <ClCompile Include="Components\camera_shake_component.cpp" />
+    <ClCompile Include="Components\cooldown_ready_pop.cpp" />
+    <ClCompile Include="Components\effect_event.cpp" />
+    <ClCompile Include="Components\effect_manager.cpp" />
+    <ClCompile Include="Components\game_scene_controller.cpp" />
+    <ClCompile Include="Components\main_camera_setter.cpp" />
+    <ClCompile Include="Components\map_provider.cpp" />
+    <ClCompile Include="Components\player_deal_damage_reaction.cpp" />
+    <ClCompile Include="Components\player_take_damage_reaction.cpp" />
+    <ClCompile Include="Components\result_screen.cpp" />
+    <ClCompile Include="Components\scene_transition_executor.cpp" />
+    <ClCompile Include="Components\sequenced_audio_event.cpp" />
+    <ClCompile Include="Components\sequenced_effect_event.cpp" />
+    <ClCompile Include="Components\UI\damage_post_effect.cpp" />
+    <ClCompile Include="Components\UI\fade.cpp" />
+    <ClCompile Include="Components\ui_navigator.cpp" />
+    <ClCompile Include="Components\wave_motion_2d.cpp" />
+    <ClCompile Include="Components\camera_controller.cpp" />
+    <ClCompile Include="Components\Character\Attack\attack_base.cpp" />
+    <ClCompile Include="Components\Character\Attack\attack_normal.cpp" />
+    <ClCompile Include="Components\Character\Attack\Player\AttackCombo\attack_combo_base.cpp" />
+    <ClCompile Include="Components\Character\Attack\Player\AttackCombo\attack_combo_one.cpp" />
+    <ClCompile Include="Components\Character\Attack\Player\AttackCombo\attack_combo_three.cpp" />
+    <ClCompile Include="Components\Character\Attack\Player\AttackCombo\attack_combo_two.cpp" />
+    <ClCompile Include="Components\Character\Attack\Player\Skill\skill_base.cpp" />
+    <ClCompile Include="Components\Character\Attack\Player\Skill\skill_one.cpp" />
+    <ClCompile Include="Components\Character\Attack\Player\Ultimate\ultimate_base.cpp" />
+    <ClCompile Include="Components\Character\Attack\Player\Ultimate\ultimate_one.cpp" />
+    <ClCompile Include="Components\Character\boss_base.cpp" />
+    <ClCompile Include="Components\Character\character_base.cpp" />
+    <ClCompile Include="Components\Character\enemy_base.cpp" />
+    <ClCompile Include="Components\Character\GoblinKing\goblin_king.cpp" />
+    <ClCompile Include="Components\Character\Goblin\goblin.cpp" />
+    <ClCompile Include="Components\Character\Player\player.cpp" />
+    <ClCompile Include="Components\damage_area.cpp" />
+    <ClCompile Include="Components\damage_area_pool.cpp" />
+    <ClCompile Include="Components\delay_follower.cpp" />
+    <ClCompile Include="Components\enemy_manager.cpp" />
+    <ClCompile Include="Components\game_manager.cpp" />
+    <ClCompile Include="Components\mesh_renderer_generator_test.cpp" />
+    <ClCompile Include="Components\root_motion_controller.cpp" />
+    <ClCompile Include="Components\rotator.cpp" />
+    <ClCompile Include="Components\scene_changer.cpp" />
+    <ClCompile Include="Components\scene_transition_controller.cpp" />
+    <ClCompile Include="Components\smooth_follow.cpp" />
+    <ClCompile Include="Components\title_scene_controller.cpp" />
+    <ClCompile Include="Components\UI\cooldown_gauge.cpp" />
+    <ClCompile Include="Components\UI\hp_bar.cpp" />
+    <ClCompile Include="Components\UI\player_ui_presenter.cpp" />
+    <ClCompile Include="Components\UI\ui_button.cpp" />
+    <ClCompile Include="component_registry.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\application.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\asset_browser.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\audio_window.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\ContextMenu\AssetHierarchy\asset_hierarchy_context_menu.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\ContextMenu\Common\add_component_menu.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\ContextMenu\Component\component_context_menu.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\ContextMenu\context_menu.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\ContextMenu\GameObject\game_object_context_menu.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\ContextMenu\GameObject\game_object_create_menu.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\ContextMenu\Scene\scene_context_menu.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\default_editor_menus.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\editor.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\editor_gizmos.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\editor_menu.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\editor_prefs.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\editor_window.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\hierarchy.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\imgui_demo_window.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\inspector.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\profiler.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\tool_window.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Editor\update_man_debugger.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Animation\animation_clip.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Animation\animation_component.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Animation\animation_state.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\asset_database.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\asset_descriptor.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\asset_hierarchy.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\asset_ptr.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\dummy_asset.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\effekseer_effect.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\fbx_meta.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\Importer\asset_importer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\Importer\asset_locker.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\Importer\audio_clip_importer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\Importer\effekseer_effect_importer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\Importer\fbx_importer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\Importer\font_importer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\Importer\import_log.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\Importer\material_importer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\Importer\render_texture_importer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\Importer\shader_importer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\Importer\texture_2d_importer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\Importer\texture_cube_importer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\Importer\txt_importer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\persistent_data_store.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Asset\text_asset.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\assimp_util.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Audio\audio.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Audio\audio_clip.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Audio\audio_listener_component.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Audio\audio_source_component.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\billboard_renderer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\camera_component.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\canvas.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\Cinema\cinema_brain_component.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\Cinema\cinema_camera_component.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\Cinema\cinema_camera_transitioner.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\component.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\component_event_tester.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\controller.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\coroutine_test.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\directional_light.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\effekseer_renderer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\frame_meta_data.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\image.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\light.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\line_renderer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\mesh_renderer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\rect_transform.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\renderer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\renderer_2d.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\rotator_component.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\skinned_mesh_renderer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\spot_light.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\text_asset_ref_test_component.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\text_renderer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Components\transform.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\component_factory.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Coroutine\coroutine_manager.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Coroutine\task.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Coroutine\wait_for_frames.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Coroutine\wait_for_next_frame.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Coroutine\wait_for_seconds.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Coroutine\wait_for_task.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Coroutine\yield_base.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\default_scene_generator.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\do.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\effekseer_util.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\engine.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\engine_profiler.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\engine_time.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\engine_util.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\event.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\game_object.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\gui.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\input.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Math\rect.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Math\trs.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\object.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\object_util.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Physics\box_collider.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Physics\bullet_debug_drawer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Physics\capsule_collider.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Physics\collider.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Physics\collision.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Physics\compound_shape.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Physics\contact_point.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Physics\mesh_collider.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Physics\physics.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Physics\plane_collider.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Physics\rigidbody_component.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Physics\rigidbody_tester_component.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Physics\sphere_collider.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\bone_weight.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\billboard.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\ConstantBuffer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\Effect\effekseer_controller.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\scene_data.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\shader_settings.cpp" />
+    <ClCompile Include="Math\box.cpp" />
+    <ClCompile Include="math_utils.cpp" />
+    <ClCompile Include="Settings\game_settings.cpp" />
+    <ClCompile Include="spring_bloom\audio_id.cpp" />
+    <ClCompile Include="spring_bloom\BattleSystem\attack_instance.cpp" />
+    <ClCompile Include="spring_bloom\BattleSystem\damage_info.cpp" />
+    <ClCompile Include="spring_bloom\Character\character_status.cpp" />
+    <ClCompile Include="spring_bloom\Character\effect_types.cpp" />
+    <ClCompile Include="spring_bloom\character_tag.cpp" />
+    <ClCompile Include="spring_bloom\CooldownEnums\goblin_king_cooldowns.cpp" />
+    <ClCompile Include="spring_bloom\CooldownEnums\player_cooldowns.cpp" />
+    <ClCompile Include="spring_bloom\cooldown_manager.cpp" />
+    <ClCompile Include="spring_bloom\direction.cpp" />
+    <ClCompile Include="spring_bloom\effect_id.cpp" />
+    <ClCompile Include="spring_bloom\States\Enemy\attack.cpp" />
+    <ClCompile Include="spring_bloom\States\Enemy\chase.cpp" />
+    <ClCompile Include="spring_bloom\States\Goblin\g_angry.cpp" />
+    <ClCompile Include="spring_bloom\States\Goblin\g_cooldown_attack.cpp" />
+    <ClCompile Include="spring_bloom\States\Goblin\g_hipdrop_attack.cpp" />
+    <ClCompile Include="spring_bloom\States\Goblin\g_hip_drop_warning.cpp" />
+    <ClCompile Include="spring_bloom\States\Goblin\g_idle.cpp" />
+    <ClCompile Include="spring_bloom\States\Goblin\g_king_puch_attack.cpp" />
+    <ClCompile Include="spring_bloom\States\Goblin\g_punch_attack.cpp" />
+    <ClCompile Include="spring_bloom\States\Goblin\rolling_attack.cpp" />
+    <ClCompile Include="spring_bloom\States\Goblin\summon_goblin.cpp" />
+    <ClCompile Include="spring_bloom\States\Player\attack_combo_state.cpp" />
+    <ClCompile Include="spring_bloom\States\Player\attack_one.cpp" />
+    <ClCompile Include="spring_bloom\States\Player\attack_three.cpp" />
+    <ClCompile Include="spring_bloom\States\Player\attack_two.cpp" />
+    <ClCompile Include="spring_bloom\States\Player\avoid.cpp" />
+    <ClCompile Include="spring_bloom\States\Player\Dead.cpp" />
+    <ClCompile Include="spring_bloom\States\Player\idle.cpp" />
+    <ClCompile Include="spring_bloom\States\Player\move.cpp" />
+    <ClCompile Include="spring_bloom\States\Player\skill_state.cpp" />
+    <ClCompile Include="spring_bloom\States\Player\ultimate_state.cpp" />
+    <ClCompile Include="spring_bloom\States\play_animation.cpp" />
+    <ClCompile Include="spring_bloom_default_scene_generator.cpp" />
+    <ClCompile Include="spring_bloom\camera_director.cpp" />
+    <ClCompile Include="spring_bloom\StateMachine\condition.cpp" />
+    <ClCompile Include="spring_bloom\StateMachine\parameter.cpp" />
+    <ClCompile Include="spring_bloom\StateMachine\state.cpp" />
+    <ClCompile Include="spring_bloom\StateMachine\state_machine.cpp" />
+    <ClCompile Include="utils.cpp" />
+    <FxCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\depth_pixel.hlsl">
+      <FileType>Document</FileType>
+      <EntryPointName>pix</EntryPointName>
+      <ShaderModel>5.1</ShaderModel>
+      <ShaderType>Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\depth_geometry.hlsl">
+      <FileType>Document</FileType>
+      <EntryPointName>geo</EntryPointName>
+      <ShaderModel>5.1</ShaderModel>
+      <ShaderType>Geometry</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\depth_vertex.hlsl">
+      <FileType>Document</FileType>
+      <EntryPointName>vrt</EntryPointName>
+      <ShaderModel>5.1</ShaderModel>
+      <ShaderType>Vertex</ShaderType>
+    </FxCompile>
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\DescriptorHeap.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\IndexBuffer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\PipelineState.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\PSOManager.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\RenderEngine.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\RootSignature.cpp" />
+    <FxCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\SkyboxPixelShader.hlsl">
+      <FileType>Document</FileType>
+      <EntryPointName>pix</EntryPointName>
+      <ShaderModel>5.1</ShaderModel>
+      <ShaderType>Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\SkyBoxVertShader.hlsl">
+      <FileType>Document</FileType>
+      <EntryPointName>vert</EntryPointName>
+      <ShaderModel>5.1</ShaderModel>
+      <ShaderType>Vertex</ShaderType>
+    </FxCompile>
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\StructuredBuffer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\Texture2D.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\Texture2DArray.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\TextureCube.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\VertexBuffer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\depth_texture.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\font_data.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\gizmos.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\ibuffer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\lighting.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\light_data.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\material.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\material_block.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\material_data.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\mesh.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\model_importer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\rendering_settings_component.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\render_pipeline.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\render_texture.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\shader.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\shader_parameter.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\shader_resource.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\shader_type.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\skybox.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\sub_mesh.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\vertex.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\Rendering\view_projection.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\scene.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\scene_manager.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\serializer.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\Engine\update_manager.cpp" />
+    <ClCompile Include="Dependencies\GenericEngine\pch.cpp" />
+    <ClCompile Include="bootstrap.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Dependencies\GenericEngine\.clang-format" />
+    <Content Include="Dependencies\GenericEngine\.git" />
+    <Content Include="Dependencies\GenericEngine\.gitignore" />
+    <Content Include="Dependencies\GenericEngine\.gitmodules" />
+    <Content Include="Dependencies\GenericEngine\.idea\.gitignore" />
+    <Content Include="Dependencies\GenericEngine\.idea\.idea.GenericEngine\.idea\.name" />
+    <Content Include="Dependencies\GenericEngine\.idea\.idea.GenericEngine\.idea\discord.xml" />
+    <Content Include="Dependencies\GenericEngine\.idea\.idea.GenericEngine\.idea\encodings.xml" />
+    <Content Include="Dependencies\GenericEngine\.idea\.idea.GenericEngine\.idea\indexLayout.xml" />
+    <Content Include="Dependencies\GenericEngine\.idea\.idea.GenericEngine\.idea\projectSettingsUpdater.xml" />
+    <Content Include="Dependencies\GenericEngine\.idea\.idea.GenericEngine\.idea\vcs.xml" />
+    <Content Include="Dependencies\GenericEngine\.idea\editor.xml" />
+    <Content Include="Dependencies\GenericEngine\.idea\vcs.xml" />
+    <Content Include="Dependencies\GenericEngine\GenericEngine.sln" />
+    <Content Include="Dependencies\GenericEngine\GenericEngine.sln.DotSettings" />
+    <Content Include="Dependencies\GenericEngine\GenericEngine.vcxproj" />
+    <Content Include="Dependencies\GenericEngine\GenericEngine.vcxproj.filters" />
+    <Content Include="Dependencies\GenericEngine\Project.vcxproj.filters" />
+    <Content Include="Dependencies\GenericEngine\README.md" />
+    <Content Include="Dependencies\GenericEngine\Resources.meta" />
+    <Content Include="Dependencies\GenericEngine\THIRD-PARTY-LICENSES" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\a\Effekseerd.lib" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\a\EffekseerRendererDX11d.lib" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\a\EffekseerRendererDX12d.lib" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\a\EffekseerRendererDX9d.lib" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\a\EffekseerRendererGLd.lib" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\a\EffekseerSoundDSoundd.lib" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\a\EffekseerSoundXAudio2d.lib" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\a\glfw3d.lib" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\a\LLGId.lib" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\cmake\Effekseer-config-debug.cmake" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\cmake\Effekseer-config.cmake" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\cmake\EffekseerRendererDX11-config-debug.cmake" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\cmake\EffekseerRendererDX11-config.cmake" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\cmake\EffekseerRendererDX12-config-debug.cmake" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\cmake\EffekseerRendererDX12-config.cmake" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\cmake\EffekseerRendererDX9-config-debug.cmake" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\cmake\EffekseerRendererDX9-config.cmake" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\cmake\EffekseerRendererGL-config-debug.cmake" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\cmake\EffekseerRendererGL-config.cmake" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\cmake\glfw3\glfw3Config.cmake" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\cmake\glfw3\glfw3ConfigVersion.cmake" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\cmake\glfw3\glfw3Targets-debug.cmake" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\cmake\glfw3\glfw3Targets.cmake" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\cmake\LLGI-config-debug.cmake" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\cmake\LLGI-config.cmake" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\Effekseer.lib" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\EffekseerRendererDX11.lib" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\EffekseerRendererDX12.lib" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\EffekseerRendererDX9.lib" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\EffekseerRendererGL.lib" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\EffekseerSoundDSound.lib" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\EffekseerSoundXAudio2.lib" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\LLGI.lib" />
+    <Content Include="Dependencies\GenericEngine\ThirdParty\Effekseer\lib\pkgconfig\glfw3.pc" />
+    <Content Include="Dependencies\GenericEngine\vcpkg-configuration.json" />
+    <Content Include="Dependencies\GenericEngine\vcpkg.json" />
+    <Content Include="vcpkg-configuration.json" />
+    <Content Include="vcpkg.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Components\animator.h" />
+    <ClInclude Include="Components\audio_event.h" />
+    <ClInclude Include="Components\audio_manager.h" />
+    <ClInclude Include="Components\barrier_target_provider.h" />
+    <ClInclude Include="Components\base_audio_event.h" />
+    <ClInclude Include="Components\camera_shake_component.h" />
+    <ClInclude Include="Components\cooldown_ready_pop.h" />
+    <ClInclude Include="Components\effect_event.h" />
+    <ClInclude Include="Components\effect_manager.h" />
+    <ClInclude Include="Components\game_scene_controller.h" />
+    <ClInclude Include="Components\main_camera_setter.h" />
+    <ClInclude Include="Components\map_provider.h" />
+    <ClInclude Include="Components\player_deal_damage_reaction.h" />
+    <ClInclude Include="Components\player_take_damage_reaction.h" />
+    <ClInclude Include="Components\result_screen.h" />
+    <ClInclude Include="Components\scene_transition_executor.h" />
+    <ClInclude Include="Components\sequenced_audio_event.h" />
+    <ClInclude Include="Components\sequenced_effect_event.h" />
+    <ClInclude Include="Components\UI\damage_post_effect.h" />
+    <ClInclude Include="Components\UI\fade.h" />
+    <ClInclude Include="Components\ui_navigator.h" />
+    <ClInclude Include="Components\wave_motion_2d.h" />
+    <ClInclude Include="Components\camera_controller.h" />
+    <ClInclude Include="Components\Character\Attack\attack_base.h" />
+    <ClInclude Include="Components\Character\Attack\attack_normal.h" />
+    <ClInclude Include="Components\Character\Attack\Player\AttackCombo\attack_combo_base.h" />
+    <ClInclude Include="Components\Character\Attack\Player\AttackCombo\attack_combo_one.h" />
+    <ClInclude Include="Components\Character\Attack\Player\AttackCombo\attack_combo_three.h" />
+    <ClInclude Include="Components\Character\Attack\Player\AttackCombo\attack_combo_two.h" />
+    <ClInclude Include="Components\Character\Attack\Player\Skill\skill_base.h" />
+    <ClInclude Include="Components\Character\Attack\Player\Skill\skill_one.h" />
+    <ClInclude Include="Components\Character\Attack\Player\Ultimate\ultimate_base.h" />
+    <ClInclude Include="Components\Character\Attack\Player\Ultimate\ultimate_one.h" />
+    <ClInclude Include="Components\Character\boss_base.h" />
+    <ClInclude Include="Components\Character\character_base.h" />
+    <ClInclude Include="Components\Character\enemy_base.h" />
+    <ClInclude Include="Components\Character\GoblinKing\goblin_king.h" />
+    <ClInclude Include="Components\Character\Goblin\goblin.h" />
+    <ClInclude Include="Components\Character\Player\player.h" />
+    <ClInclude Include="Components\damage_area.h" />
+    <ClInclude Include="Components\damage_area_pool.h" />
+    <ClInclude Include="Components\delay_follower.h" />
+    <ClInclude Include="Components\enemy_manager.h" />
+    <ClInclude Include="Components\game_manager.h" />
+    <ClInclude Include="Components\mesh_renderer_generator_test.h" />
+    <ClInclude Include="Components\root_motion_controller.h" />
+    <ClInclude Include="Components\rotator.h" />
+    <ClInclude Include="Components\scene_changer.h" />
+    <ClInclude Include="Components\scene_transition_controller.h" />
+    <ClInclude Include="Components\smooth_follow.h" />
+    <ClInclude Include="Components\title_scene_controller.h" />
+    <ClInclude Include="Components\UI\cooldown_gauge.h" />
+    <ClInclude Include="Components\UI\hp_bar.h" />
+    <ClInclude Include="Components\UI\player_ui_presenter.h" />
+    <ClInclude Include="Components\UI\ui_button.h" />
+    <ClInclude Include="component_registry.h" />
+    <ClInclude Include="Dependencies\GenericEngine\application.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\asset_browser.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\audio_window.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\ContextMenu\AssetHierarchy\asset_hierarchy_context_menu.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\ContextMenu\Common\add_component_menu.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\ContextMenu\Component\component_context_menu.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\ContextMenu\context_menu.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\ContextMenu\GameObject\game_object_context_menu.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\ContextMenu\GameObject\game_object_create_menu.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\ContextMenu\Scene\scene_context_menu.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\default_editor_menus.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\editor.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\editor_gizmos.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\editor_menu.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\editor_prefs.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\editor_window.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\hierarchy.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\imgui_demo_window.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\inspector.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\profiler.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\tool_window.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Editor\update_man_debugger.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Animation\animation_clip.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Animation\animation_component.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Animation\animation_state.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\asset_database.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\asset_descriptor.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\asset_hierarchy.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\asset_ptr.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\dummy_asset.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\effekseer_effect.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\fbx_meta.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\Importer\asset_importer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\Importer\asset_locker.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\Importer\audio_clip_importer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\Importer\effekseer_effect_importer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\Importer\fbx_importer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\Importer\font_importer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\Importer\import_log.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\Importer\material_importer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\Importer\render_texture_importer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\Importer\shader_importer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\Importer\texture_2d_importer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\Importer\texture_cube_importer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\Importer\txt_importer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\inspectable_asset.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\persistent_data_store.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Asset\text_asset.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\assimp_util.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Audio\audio.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Audio\audio_clip.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Audio\audio_listener_component.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Audio\audio_source_component.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\billboard_renderer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\camera_component.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\canvas.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\Cinema\cinema_brain_component.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\Cinema\cinema_camera_component.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\Cinema\cinema_camera_transitioner.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\component.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\component_event_tester.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\controller.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\coroutine_test.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\directional_light.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\effekseer_renderer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\frame_meta_data.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\image.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\light.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\line_renderer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\mesh_renderer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\rect_transform.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\renderer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\renderer_2d.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\rotator_component.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\skinned_mesh_renderer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\spot_light.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\text_asset_ref_test_component.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\text_renderer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Components\transform.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\component_factory.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Coroutine\coroutine_manager.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Coroutine\task.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Coroutine\wait_for_frames.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Coroutine\wait_for_next_frame.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Coroutine\wait_for_seconds.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Coroutine\wait_for_task.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Coroutine\yield_base.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\default_scene_generator.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\do.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\effekseer_util.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\enable_shared_from_base.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\engine.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\engine_profiler.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\engine_time.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\engine_traits.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\engine_util.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\event.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\event_receivers.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\game_object.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\gui.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\guid_serializer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\input.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\inspectable.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\logger.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Math\mathf.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Math\math_serializer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Math\rect.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Math\trs.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\object.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\object_util.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Physics\box_collider.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Physics\bullet_debug_drawer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Physics\capsule_collider.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Physics\collider.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Physics\collision.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Physics\compound_shape.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Physics\contact_point.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Physics\mesh_collider.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Physics\physics.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Physics\plane_collider.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Physics\rigidbody_component.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Physics\rigidbody_tester_component.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Physics\sphere_collider.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\bone_weight.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\2DShader.hlsli" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\billboard.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\ComPtr.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\ConstantBuffer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\DescriptorHeap.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\FeatureLevel.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\IndexBuffer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\PipelineState.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\PSOManager.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\RenderEngine.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\RootSignature.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\StructuredBuffer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\Texture2D.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\Texture2DArray.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\TextureCube.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\VertexBuffer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\depth_texture.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\Effect\effekseer_controller.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\font_data.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\gizmos.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\ibuffer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\lighting.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\light_data.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\material.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\material_block.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\material_data.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\mesh.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\model_importer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\rendering_constants.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\rendering_serializer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\rendering_settings_component.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\render_pipeline.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\render_texture.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\scene_data.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\shader.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\shader_parameter.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\shader_resource.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\shader_settings.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\shader_type.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\skybox.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\sub_mesh.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\vertex.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\Rendering\view_projection.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\scene.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\scene_manager.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\serializer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\str_util.h" />
+    <ClInclude Include="Dependencies\GenericEngine\Engine\update_manager.h" />
+    <ClInclude Include="Dependencies\GenericEngine\pch.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX11\EffekseerRendererDX11.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\ad_model_distortion_ps.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\ad_model_distortion_vs.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\ad_model_lit_ps.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\ad_model_lit_vs.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\ad_model_unlit_ps.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\ad_model_unlit_vs.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\ad_sprite_distortion_vs.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\ad_sprite_lit_vs.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\ad_sprite_unlit_vs.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\EffekseerMaterialCompilerDX12.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\EffekseerRendererDX12.Base.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\EffekseerRendererDX12.Base.Pre.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\EffekseerRendererDX12.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\EffekseerRendererDX12.Renderer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\model_distortion_ps.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\model_distortion_vs.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\model_lit_ps.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\model_lit_vs.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\model_unlit_ps.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\model_unlit_vs.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\sprite_distortion_vs.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\sprite_lit_vs.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX12\sprite_unlit_vs.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererDX9\EffekseerRendererDX9.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\EffekseerRendererGL\EffekseerRendererGL.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\Effekseer\Effekseer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\Effekseer\Effekseer.Modules.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\Effekseer\Effekseer.SIMD.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\GLFW\glfw3.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\GLFW\glfw3native.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\LLGI\LLGI.Base.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\LLGI\LLGI.Buffer.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\LLGI\LLGI.CommandList.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\LLGI\LLGI.Compiler.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\LLGI\LLGI.Graphics.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\LLGI\LLGI.PipelineState.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\LLGI\LLGI.Platform.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\LLGI\LLGI.Shader.h" />
+    <ClInclude Include="Dependencies\GenericEngine\ThirdParty\Effekseer\include\LLGI\LLGI.Texture.h" />
+    <ClInclude Include="math_utils.h" />
+    <ClInclude Include="Settings\game_settings.h" />
+    <ClInclude Include="spring_bloom\audio_id.h" />
+    <ClInclude Include="spring_bloom\BattleSystem\attack_instance.h" />
+    <ClInclude Include="spring_bloom\BattleSystem\damage_info.h" />
+    <ClInclude Include="spring_bloom\camera_director.h" />
+    <ClInclude Include="spring_bloom\Character\character_status.h" />
+    <ClInclude Include="spring_bloom\Character\effect_types.h" />
+    <ClInclude Include="spring_bloom\character_tag.h" />
+    <ClInclude Include="spring_bloom\CooldownEnums\goblin_king_cooldowns.h" />
+    <ClInclude Include="spring_bloom\CooldownEnums\player_cooldowns.h" />
+    <ClInclude Include="spring_bloom\cooldown_manager.h" />
+    <ClInclude Include="spring_bloom\direction.h" />
+    <ClInclude Include="spring_bloom\effect_id.h" />
+    <ClInclude Include="spring_bloom\StateMachine\condition.h" />
+    <ClInclude Include="spring_bloom\StateMachine\parameter.h" />
+    <ClInclude Include="spring_bloom\StateMachine\state.h" />
+    <ClInclude Include="spring_bloom\StateMachine\state_machine.h" />
+    <ClInclude Include="spring_bloom\States\Enemy\attack.h" />
+    <ClInclude Include="spring_bloom\States\Enemy\chase.h" />
+    <ClInclude Include="spring_bloom\States\Goblin\g_angry.h" />
+    <ClInclude Include="spring_bloom\States\Goblin\g_cooldown_attack.h" />
+    <ClInclude Include="spring_bloom\States\Goblin\g_hipdrop_attack.h" />
+    <ClInclude Include="spring_bloom\States\Goblin\g_hip_drop_warning.h" />
+    <ClInclude Include="spring_bloom\States\Goblin\g_idle.h" />
+    <ClInclude Include="spring_bloom\States\Goblin\g_king_puch_attack.h" />
+    <ClInclude Include="spring_bloom\States\Goblin\g_punch_attack.h" />
+    <ClInclude Include="spring_bloom\States\Goblin\rolling_attack.h" />
+    <ClInclude Include="spring_bloom\States\Goblin\summon_goblin.h" />
+    <ClInclude Include="spring_bloom\States\Player\attack_combo_state.h" />
+    <ClInclude Include="spring_bloom\States\Player\attack_one.h" />
+    <ClInclude Include="spring_bloom\States\Player\attack_three.h" />
+    <ClInclude Include="spring_bloom\States\Player\attack_two.h" />
+    <ClInclude Include="spring_bloom\States\Player\avoid.h" />
+    <ClInclude Include="spring_bloom\States\Player\Dead.h" />
+    <ClInclude Include="spring_bloom\States\Player\idle.h" />
+    <ClInclude Include="spring_bloom\States\Player\move.h" />
+    <ClInclude Include="spring_bloom\States\Player\skill_state.h" />
+    <ClInclude Include="spring_bloom\States\Player\ultimate_state.h" />
+    <ClInclude Include="spring_bloom\States\play_animation.h" />
+    <ClInclude Include="Math\box.h" />
+    <ClInclude Include="spring_bloom_default_scene_generator.h" />
+    <ClInclude Include="utils.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\LinePixelShader.hlsl">
+      <FileType>Document</FileType>
+      <ShaderModel>5.1</ShaderModel>
+      <ShaderType>Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\LineVertexShader.hlsl">
+      <FileType>Document</FileType>
+      <ShaderModel>5.1</ShaderModel>
+      <ShaderType>Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\2DPixelShader.hlsl">
+      <EntryPointName>pix</EntryPointName>
+      <FileType>Document</FileType>
+      <ShaderModel>5.1</ShaderModel>
+      <ShaderType>Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\2DVertShader.hlsl">
+      <EntryPointName>vrt</EntryPointName>
+      <FileType>Document</FileType>
+      <ShaderModel>5.1</ShaderModel>
+      <ShaderType>Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\BasicPixelShader.hlsl">
+      <EntryPointName>BasicPS</EntryPointName>
+      <ShaderModel>5.1</ShaderModel>
+      <ShaderType>Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Dependencies\GenericEngine\Engine\Rendering\CabotEngine\Graphics\BasicVertexShader.hlsl">
+      <EntryPointName>BasicVS</EntryPointName>
+      <ShaderModel>5.1</ShaderModel>
+      <ShaderType>Vertex</ShaderType>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Components\Character\Attack\GoblinKing\" />
+    <Folder Include="Resources\" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>15.0</VCProjectVersion>
+    <ProjectGuid>{E3CA8737-A169-4A7D-AB28-E884A1EEF789}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <RootNamespace>SpringBloom</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)Engine;$(ProjectDir)ThirdParty\dxlib_h</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(ProjectDir)ThirdParty\dxlib_h;$(ProjectDir)ThirdParty\imgui;$(ProjectDir)ThirdParty\implot;$(ProjectDir)ThirdParty\cereal\include;$(ProjectDir)Engine;$(ProjectDir)ThirdParty\assimp\lib
+            </AdditionalLibraryDirectories>
+      <PerUserRedirection>true</PerUserRedirection>
+      <DelayLoadDLLs>assimp-vc143-mtd.dll;%(DelayLoadDLLs)</DelayLoadDLLs>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)Engine;$(ProjectDir)ThirdParty\dxlib_h</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(ProjectDir)ThirdParty\dxlib_h;$(ProjectDir)ThirdParty\imgui;$(ProjectDir)ThirdParty\implot;$(ProjectDir)ThirdParty\cereal\include;$(ProjectDir)Engine;$(ProjectDir)ThirdParty\assimp\lib
+            </AdditionalLibraryDirectories>
+      <PerUserRedirection>true</PerUserRedirection>
+      <DelayLoadDLLs>assimp-vc143-mt.dll;%(DelayLoadDLLs)</DelayLoadDLLs>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MultiProcessorCompilation>false</MultiProcessorCompilation>
+      <EnableParallelCodeGeneration>true</EnableParallelCodeGeneration>
+      <AdditionalIncludeDirectories>$(ProjectDir)Dependencies\GenericEngine\ThirdParty\Effekseer\include\Effekseer;$(ProjectDir)Dependencies\GenericEngine;$(ProjectDir)Dependencies\GenericEngine\Engine;$(ProjectDir)Dependencies\GenericEngine\ThirdParty\dxlib_h;$(ProjectDir)vcpkg_installed\x64-windows\x64-windows\include\bullet</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(ProjectDir)Dependencies\GenericEngine\ThirdParty\dxlib_h;$(ProjectDir)Dependencies\GenericEngine;$(ProjectDir)Dependencies\GenericEngine\Engine
+;$(ProjectDir)Dependencies\GenericEngine\ThirdParty\dxlib_h;$(ProjectDir)Dependencies\GenericEngine;$(ProjectDir)Dependencies\GenericEngine\ThirdParty\Effekseer\lib</AdditionalLibraryDirectories>
+      <PerUserRedirection>true</PerUserRedirection>
+      <DelayLoadDLLs>assimp-vc143-mtd.dll;%(DelayLoadDLLs)</DelayLoadDLLs>
+      <AdditionalDependencies>$(ProjectDir)Dependencies\GenericEngine\ThirdParty\Effekseer\lib\*.lib;%(AdditionalDependencies);$(_ZVcpkgCurrentInstalledDir)$(_ZVcpkgConfigSubdir)lib\*.lib</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir)Dependencies\GenericEngine\ThirdParty\Effekseer\include\Effekseer;$(ProjectDir)Dependencies\GenericEngine;$(ProjectDir)Dependencies\GenericEngine\Engine;$(ProjectDir)Dependencies\GenericEngine\ThirdParty\dxlib_h;$(ProjectDir)vcpkg_installed\x64-windows\x64-windows\include\bullet</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(ProjectDir)Dependencies\GenericEngine\ThirdParty\dxlib_h;$(ProjectDir)Dependencies\GenericEngine;$(ProjectDir)Dependencies\GenericEngine\Engine                </AdditionalLibraryDirectories>
+      <PerUserRedirection>true</PerUserRedirection>
+      <DelayLoadDLLs>assimp-vc143-mt.dll;%(DelayLoadDLLs)</DelayLoadDLLs>
+      <AdditionalDependencies>$(ProjectDir)Dependencies\GenericEngine\ThirdParty\Effekseer\lib\*.lib;%(AdditionalDependencies);$(_ZVcpkgCurrentInstalledDir)$(_ZVcpkgConfigSubdir)lib\*.lib</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Label="Vcpkg">
+    <VcpkgEnableManifest>true</VcpkgEnableManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir)Dependencies\GenericEngine;$(ProjectDir)Dependencies\GenericEngine\Engine;$(ProjectDir)Dependencies\GenericEngine\ThirdParty\dxlib_h;$(ProjectDir)vcpkg_installed\x32-windows\x32-windows\include\bullet</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(ProjectDir)Dependencies\GenericEngine\ThirdParty\dxlib_h;$(ProjectDir)Dependencies\GenericEngine;$(ProjectDir)Dependencies\GenericEngine\Engine
+            </AdditionalLibraryDirectories>
+      <PerUserRedirection>true</PerUserRedirection>
+      <DelayLoadDLLs>assimp-vc143-mtd.dll;%(DelayLoadDLLs)</DelayLoadDLLs>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir)Dependencies\GenericEngine;$(ProjectDir)
+                Dependencies\GenericEngine\Engine;$(ProjectDir)Dependencies\GenericEngine\ThirdParty\dxlib_h;$(ProjectDir)vcpkg_installed\x32-windows\x32-windows\include\bullet
+            </AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(ProjectDir)Dependencies\GenericEngine\ThirdParty\dxlib_h;$(ProjectDir)Dependencies\GenericEngine;$(ProjectDir)Dependencies\GenericEngine\Engine
+            </AdditionalLibraryDirectories>
+      <PerUserRedirection>true</PerUserRedirection>
+      <DelayLoadDLLs>assimp-vc143-mt.dll;%(DelayLoadDLLs)</DelayLoadDLLs>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir)Dependencies\GenericEngine\ThirdParty\Effekseer\include\Effekseer;$(ProjectDir)Dependencies\GenericEngine;$(ProjectDir)Dependencies\GenericEngine\Engine;$(ProjectDir)Dependencies\GenericEngine\ThirdParty\dxlib_h;$(ProjectDir)vcpkg_installed\x64-windows\x64-windows\include\bullet</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <EnableParallelCodeGeneration>true</EnableParallelCodeGeneration>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(ProjectDir)Dependencies\GenericEngine\ThirdParty\dxlib_h;$(ProjectDir)Dependencies\GenericEngine;$(ProjectDir)Dependencies\GenericEngine\Engine
+            </AdditionalLibraryDirectories>
+      <PerUserRedirection>true</PerUserRedirection>
+      <DelayLoadDLLs>assimp-vc143-mtd.dll;%(DelayLoadDLLs)</DelayLoadDLLs>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir)Dependencies\GenericEngine\ThirdParty\Effekseer\include\Effekseer;$(ProjectDir)Dependencies\GenericEngine;$(ProjectDir)Dependencies\GenericEngine\Engine;$(ProjectDir)Dependencies\GenericEngine\ThirdParty\dxlib_h;$(ProjectDir)vcpkg_installed\x64-windows\x64-windows\include\bullet</AdditionalIncludeDirectories>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(ProjectDir)Dependencies\GenericEngine\ThirdParty\dxlib_h;$(ProjectDir)Dependencies\GenericEngine;$(ProjectDir)Dependencies\GenericEngine\Engine</AdditionalLibraryDirectories>
+      <PerUserRedirection>true</PerUserRedirection>
+      <DelayLoadDLLs>assimp-vc143-mt.dll;%(DelayLoadDLLs)</DelayLoadDLLs>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

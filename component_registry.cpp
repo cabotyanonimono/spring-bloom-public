@@ -1,0 +1,100 @@
+﻿#include "pch.h"
+#include "component_registry.h"
+#include "component_factory.h"
+#include "Components/audio_event.h"
+#include "Components/audio_manager.h"
+#include "Components/barrier_target_provider.h"
+#include "Components/base_audio_event.h"
+#include "Components/UI/hp_bar.h"
+#include "Components/camera_controller.h"
+#include "Components/damage_area_pool.h"
+#include "Components/delay_follower.h"
+#include "Components/effect_manager.h"
+#include "Components/game_manager.h"
+#include "Components/Character/GoblinKing/goblin_king.h"
+#include "Components/mesh_renderer_generator_test.h"
+#include "Components/root_motion_controller.h"
+#include "Components/Character/Player/player.h"
+#include "Components/rotator.h"
+#include "Components/scene_changer.h"
+#include "Components/title_scene_controller.h"
+#include "Components/Character/Attack/attack_normal.h"
+#include "Components/Character/Attack/Player/AttackCombo/attack_combo_one.h"
+#include "Components/Character/Attack/Player/AttackCombo/attack_combo_three.h"
+#include "Components/Character/Attack/Player/AttackCombo/attack_combo_two.h"
+#include "Components/UI/ui_button.h"
+#include "spring_bloom/camera_director.h"
+#include "Components/Character/Attack/Player/Skill/skill_one.h"
+#include "Components/Character/Attack/Player/Ultimate/ultimate_one.h"
+#include "Components/Character/Goblin/goblin.h"
+#include "Components/enemy_manager.h"
+#include "Components/game_scene_controller.h"
+#include "Components/main_camera_setter.h"
+#include "Components/map_provider.h"
+#include "Components/player_deal_damage_reaction.h"
+#include "Components/player_take_damage_reaction.h"
+#include "Components/result_screen.h"
+#include "Components/scene_transition_controller.h"
+#include "Components/scene_transition_executor.h"
+#include "Components/sequenced_audio_event.h"
+#include "Components/sequenced_effect_event.h"
+#include "Components/ui_navigator.h"
+#include "Components/wave_motion_2d.h"
+#include "Components/UI/cooldown_gauge.h"
+#include "Components/UI/damage_post_effect.h"
+#include "Components/UI/player_ui_presenter.h"
+
+namespace spring_bloom
+{
+    void ComponentRegistry::RegisterComponents()
+    {
+#define ADD_COMPONENT(type, category) engine::IComponentFactory::Register(std::make_shared<engine::ComponentFactory<type>>(category))
+        
+        ADD_COMPONENT(AudioManager, "SpringBloom/Audio");
+        ADD_COMPONENT(Animator, "SpringBloom");
+        ADD_COMPONENT(player::AttackComboOne, "SpringBloom/Combat");
+        ADD_COMPONENT(player::AttackComboTwo, "SpringBloom/Combat");
+        ADD_COMPONENT(player::AttackComboThree, "SpringBloom/Combat");
+        ADD_COMPONENT(AttackNormal, "SpringBloom/Attack");
+        ADD_COMPONENT(BaseAudioEvent, "SpringBloom/Audio");
+        ADD_COMPONENT(BarrierTargetProvider, "SpringBloom");
+        ADD_COMPONENT(CameraController, "SpringBloom/Camera");
+        ADD_COMPONENT(CameraDirector, "SpringBloom/Camera");
+        ADD_COMPONENT(CameraShakeComponent, "SpringBloom/Camera");
+        ADD_COMPONENT(CooldownGauge, "SpringBloom/UI");
+        ADD_COMPONENT(CooldownReadyPop, "SpringBloom/UI");
+        ADD_COMPONENT(DamageArea, "SpringBloom/Combat");
+        ADD_COMPONENT(DamageAreaPool, "SpringBloom/Combat");
+        ADD_COMPONENT(DamagePostEffect, "SpringBloom/UI");
+        ADD_COMPONENT(DelayFollower, "SpringBloom");
+        ADD_COMPONENT(EnemyManager, "SpringBloom/Combat");
+        ADD_COMPONENT(EffectManager, "SpringBloom/Effect");
+        ADD_COMPONENT(Fade, "SpringBloom/UI");
+        ADD_COMPONENT(GameManager, "SpringBloom");
+        ADD_COMPONENT(GameSceneController, "SpringBloom");
+        ADD_COMPONENT(GoblinKing, "SpringBloom/Combat");
+        ADD_COMPONENT(Goblin, "SpringBloom/Combat");
+        ADD_COMPONENT(HpBar, "SpringBloom/UI");
+        ADD_COMPONENT(MainCameraSetter, "SpringBloom/Camera");
+        ADD_COMPONENT(MapProvider, "SpringBloom/Map");
+        ADD_COMPONENT(MeshRendererGenerator, "SpringBloom");
+        ADD_COMPONENT(Player, "SpringBloom/Combat");
+        ADD_COMPONENT(player::PlayerDealDamageReaction, "SpringBloom/Player");
+        ADD_COMPONENT(player::PlayerTakeDamageReaction, "SpringBloom/Player");
+        ADD_COMPONENT(PlayerUiPresenter, "SpringBloom/UI");
+        ADD_COMPONENT(ResultScreen, "SpringBloom");
+        ADD_COMPONENT(RootMotionController, "SpringBloom");
+        ADD_COMPONENT(Rotation, "SpringBloom");
+        ADD_COMPONENT(SceneChanger, "SpringBloom/Scene");
+        ADD_COMPONENT(SequencedAudioEvent, "SpringBloom/Audio");
+        ADD_COMPONENT(SequencedEffectEvent, "SpringBloom/Effect");
+        ADD_COMPONENT(SceneTransitionController, "SpringBloom/Scene");
+        ADD_COMPONENT(SceneTransitionExecutor, "SpringBloom/Scene");
+        ADD_COMPONENT(player::SkillOne, "SpringBloom/Combat");
+        ADD_COMPONENT(TitleSceneController, "SpringBloom/Scene");
+        ADD_COMPONENT(player::UltimateOne, "SpringBloom/Combat");
+        ADD_COMPONENT(UIButton, "SpringBloom/UI");
+        ADD_COMPONENT(UINavigator, "SpringBloom/UI");
+        ADD_COMPONENT(WaveMotion2D, "SpringBloom/UI");
+    }
+}

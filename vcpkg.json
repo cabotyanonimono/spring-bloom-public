@@ -1,0 +1,30 @@
+{
+  "dependencies": [
+    "assimp",
+    "cereal",
+    "directx-headers",
+    "directxtex",
+    {
+      "name": "directxtk12",
+      "version>=": "2024-09-04"
+    },
+    {
+      "name": "imgui",
+      "features": [
+        "docking-experimental",
+        "dx11-binding",
+        "dx12-binding",
+        "win32-binding"
+      ]
+    },
+    "implot",
+    "crossguid",
+    "bullet3"
+  ],
+  "overrides": [
+    {
+      "name": "directxtk12",
+      "version": "2024-09-04"
+    }
+  ]
+}

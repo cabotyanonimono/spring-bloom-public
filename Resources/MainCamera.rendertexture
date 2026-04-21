@@ -1,0 +1,21 @@
+{
+    "value0": {
+        "polymorphic_id": 1073741824,
+        "ptr_wrapper": {
+            "id": 2147483649,
+            "data": {
+                "cereal_class_version": 0,
+                "value0": {
+                    "cereal_class_version": 1,
+                    "m_guid_": "054c2a52-db51-41ab-adca-c28f55ab9346",
+                    "m_name_": "MainCamera.rendertexture"
+                },
+                "tex_data": [],
+                "width": 0,
+                "height": 0,
+                "format": 0,
+                "mip_level": 0
+            }
+        }
+    }
+}
